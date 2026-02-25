@@ -1,0 +1,28 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #333;
+}
+
+nav {
+  background-color: #1b3a2e;
+  padding: 15px;
+}
+
+nav a {
+  color: #c9a66b;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #6b4c3b;
+}
+
+img {
+  border-radius: 50%;
+  border: 3px solid #6b4c3b;
+  margin: 10px;
+}
